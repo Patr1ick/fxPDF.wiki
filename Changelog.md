@@ -1,13 +1,13 @@
 # v1.0:
-- Added MinimalViewer
-- Added SampleViewer
-- Added PDFContent
-- Added ZoomTool
-- Added Parameter for the ViewerEvent
-- Added Launcher for the jar executable
-- Renamed CustomEvent, etc. to ViewerEvent, ViewerActionEvent and ViewerEventHandler
-- Changed Dark Theme
-- Changed ViewerActionEvent for better synchronization between the nodes 
-- Removed Viewer (replaced by MinimalViewer)
-- Removed PDFViewer (Replaced by SampleViewer)
-- Removed PagePreview due performance issues
+- __Added__ MinimalViewer
+- __Added__ SampleViewer
+- __Added__ PDFContent
+- __Added__ ZoomTool
+- __Added__ Parameter for the ViewerEvent
+- __Added__ Launcher for the jar executable
+- __Renamed__ CustomEvent, etc. to ViewerEvent, ViewerActionEvent and ViewerEventHandler
+- __Changed__ Dark Theme
+- __Changed__ ViewerActionEvent for better synchronization between the nodes 
+- __Removed__ Viewer (replaced by MinimalViewer)
+- __Removed__ PDFViewer (Replaced by SampleViewer)
+- __Removed__ PagePreview due performance issues
