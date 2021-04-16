@@ -1,6 +1,7 @@
 Welcome to the fxPDF wiki!
 This wiki is in work...
 # Content
+- [Integrate it into your project](https://github.com/Patr1ick/fxPDF/wiki/Integrate-it-into-your-project)
 - [Nodes](https://github.com/Patr1ick/fxPDF/wiki/Nodes)
     - Viewer
         - [MinimalViewer](https://github.com/Patr1ick/fxPDF/wiki/MinimalViewer)
