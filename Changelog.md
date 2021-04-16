@@ -5,9 +5,13 @@
 - __Added__ ZoomTool
 - __Added__ Parameter for the ViewerEvent
 - __Added__ Launcher for the jar executable
+- __Added__ Drag'n'Drop to open new PDF
 - __Renamed__ CustomEvent, etc. to ViewerEvent, ViewerActionEvent and ViewerEventHandler
 - __Changed__ Dark Theme
 - __Changed__ ViewerActionEvent for better synchronization between the nodes 
 - __Removed__ Viewer (replaced by MinimalViewer)
 - __Removed__ PDFViewer (Replaced by SampleViewer)
 - __Removed__ PagePreview due performance issues
+- __Updated__ to Java 11
+- __Updated__ project to JavaFX 11
+- __Updated__ project to Maven project
