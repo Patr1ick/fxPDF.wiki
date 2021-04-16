@@ -1,6 +1,6 @@
 There are currently two ways to link this library into your project.
 # .jar-File
-You can download the jar file and add this to your project. You will sure find a tutorial for your favourite IDE in the internet, how to include a .jar dependency into a project.
+You can download the jar file [here](https://github.com/Patr1ick/fxPDF/releases) and add this to your project. You will sure find a tutorial for your favourite IDE in the internet, how to include a .jar dependency into a project.
 # Build it with maven
 You can clone this project and run the command ``mvn install``. This will add it into your local maven repository, so that you can include it into your pom.xml:
 ```xml
