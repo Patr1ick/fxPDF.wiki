@@ -10,4 +10,4 @@ You can clone this project and run the command ``mvn install``. This will add it
     <version>1.0</version>
 </dependency>
 ```
-Maven will first search the dependency in the local repository and if it does not find it, it will search in the Maven Central, where this library is not provided at the moment!
+__Maven will first search the dependency in the local repository and if it does not find it, it will search in the Maven Central, where this library is not provided at the moment!__
