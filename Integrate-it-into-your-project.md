@@ -5,7 +5,7 @@ You can download the jar file [here](https://github.com/Patr1ick/fxPDF/releases)
 You can clone this project and run the command ``mvn install``. This will add it into your local maven repository, so that you can include it into your pom.xml:
 ```xml
 <dependency>
-    <groupId>com.github.patr1ick</groupId>
+    <groupId>eu.patrickgeiger</groupId>
     <artifactId>fxPDF</artifactId>
     <version>1.0</version>
 </dependency>
