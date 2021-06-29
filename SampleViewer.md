@@ -13,3 +13,8 @@ __Screenshot__: tbd.
 __Screenshot__: tbd.
 ### CUSTOM
 You will need to provide a path to your .css file via ``sv.setCustom_path_css(path);``
+# Screenshot
+## Dark Theme
+![Screenshot of the SampleViewer with the dark theme](https://github.com/Patr1ick/fxPDF/blob/v1.1/wiki/img/sampleviewer-night.png)
+## Light Theme
+![Screenshot of the SampleViewer with the lighttheme](https://github.com/Patr1ick/fxPDF/blob/v1.1/wiki/img/sampleviewer-light.png)
