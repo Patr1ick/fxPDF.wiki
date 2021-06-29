@@ -1,4 +1,11 @@
-# v1.0:
+### v1.1:
+- __Added__ ImageTools
+- __Updated__ PDFBox version to 2.0.24
+- __Changed__ Zoom: The viewer scales now the image and do not render it again if the scaleFactor has changed
+- __Changed__ Renamed several methods
+- __Changed__ Project structure
+
+## v1.0:
 - __Added__ MinimalViewer
 - __Added__ SampleViewer
 - __Added__ PDFContent
