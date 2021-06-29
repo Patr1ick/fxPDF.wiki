@@ -1,5 +1,5 @@
 Welcome to the fxPDF wiki!
-This wiki is in work...
+This wiki is in progress.
 # Content
 - [Integrate it into your project](https://github.com/Patr1ick/fxPDF/wiki/Integrate-it-into-your-project)
 - [Nodes](https://github.com/Patr1ick/fxPDF/wiki/Nodes)
