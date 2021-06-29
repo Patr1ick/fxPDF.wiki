@@ -1,4 +1,4 @@
-The MinimalViewer is the minimal version of a PDF viewer. It will just show you the current page of the pdf. The viewer of the style is that it will just show a single page which can be switched by pressing the arrow keys or just simple scrolling. When you reach the end or the beginning of a page it will switch to the page before or next to the current page.
+The MinimalViewer is the minimal version of a PDF viewer. It will just show you the current page of the pdf. The viewer of the style is that it will just show a single page which can be switched by pressing the arrow keys or just simple scrolling. When you reach the end or the beginning of a page it will switch to the page before or next to the current page. You can zoom in/out by pressing your control button and scroll with your mouse wheel.
 # Usage
 ## Declaration
 ```java
