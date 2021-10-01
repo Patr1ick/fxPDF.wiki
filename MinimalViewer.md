@@ -47,6 +47,6 @@ There are several "Parameter" which trigger an event:
 
 # Screenshots
 ## Dark Theme
-![Screenshot of the MinimalViewer with the dark theme](https://github.com/Patr1ick/fxPDF/blob/v1.1/wiki/img/viewer-night.png)
+![Screenshot of the MinimalViewer with the dark theme](https://github.com/Patr1ick/fxPDF/blob/master/wiki/img/viewer-night.png)
 ## Light Theme
-![Screenshot of the MinimalViewer with the light theme](https://github.com/Patr1ick/fxPDF/blob/v1.1/wiki/img/viewer-light.png)
+![Screenshot of the MinimalViewer with the light theme](https://github.com/Patr1ick/fxPDF/blob/master/wiki/img/viewer-light.png)
